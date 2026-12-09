@@ -1,5 +1,7 @@
 # 2026 ChatGPT Plus 到期怎么续费？国内自助充值完整教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 ChatGPT Plus 到期以后，很多用户第一反应是：
 
 **是不是要重新注册账号？之前的聊天记录会不会没有？国内还能不能继续充值？**
@@ -10,7 +12,7 @@ ChatGPT Plus 到期以后，很多用户第一反应是：
 
 国内 ChatGPT Plus、Pro 自助充值入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 一、续费前先登录原来的 ChatGPT 账号
 
@@ -42,7 +44,7 @@ A账号平时使用
 
 打开：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入网站后，查看当前提供的 ChatGPT 相关商品。
 
@@ -274,7 +276,7 @@ A账号平时使用
 
 国内自助充值入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 十二、常见问题
 
@@ -294,7 +296,7 @@ A账号平时使用
 
 可以查看国内第三方服务平台当前提供的相关方案：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ### Q5：付款以后没有马上显示 Plus 怎么办？
 
@@ -320,7 +322,7 @@ ChatGPT Plus 到期以后，续费其实不复杂。
 
 国内 ChatGPT Plus、Pro 自助充值入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入网站后，根据当前商品说明选择套餐、提交订单并完成付款即可。
 
