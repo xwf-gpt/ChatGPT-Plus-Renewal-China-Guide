@@ -1,5 +1,7 @@
 # 2026 ChatGPT Plus 到期怎么续费？国内自助充值完整教程
 
+> 本文是专题页。更多开通、续费和到账问题，见 [订阅指南总入口](https://github.com/xwf-gpt/chatgpt-plus-tutorial)；也可直接看[续费与订阅管理](https://github.com/xwf-gpt/chatgpt-plus-tutorial/blob/main/faq/README.md#价格续费与管理)。
+
 > 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
 
 ChatGPT Plus 到期以后，很多用户第一反应是：
